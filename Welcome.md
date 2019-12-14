@@ -1,4 +1,7 @@
-# Welcome to the kBox wiki!
+
+Welcome to the kBox wiki! To get started check out the (Getting Started Section)[#Getting Started], if you're looking for the [Classes Of K](#Classes) they're just down bellow!
+
+Thanks again for using K!
 
 ## Gettings Started
 1. Setup
